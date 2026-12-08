@@ -1,7 +1,13 @@
 # Yoann Lutchmeenaraidoo
 
-I build and deploy end-to-end tools (local LLM tooling, Python pipelines, monitoring and
-ops dashboards) and I work directly with the people who use them. Based in Mauritius.
+I build and deploy end-to-end tools and work directly with the people who use them.
+Based in Mauritius.
+
+- **Web development**: web apps and internal tools, front end to back end.
+- **Automation**: scripts and pipelines that replace manual, repetitive work.
+- **AI and LLM tools**: local LLM setups, coding-agent workflows, LLM API integrations.
+- **Monitoring and BI**: ops dashboards and reports for the teams that depend on them.
+- **DevSecOps**: CI/CD with tests and security checks, containers, secrets kept out of code.
 
 ## Featured projects
 
