@@ -34,8 +34,11 @@ ships as a Docker image.
 
 ## What I work with
 
-Python · Flask · Bash · Docker · GitHub Actions · pytest · local LLMs (Ollama, llama.cpp,
-GGUF) · LLM APIs (OpenAI, Gemini) · REST API integrations · monitoring (Centreon)
+[![Python, TypeScript, PHP, Bash, Flask, Node.js, Bootstrap, MySQL, Docker, Kubernetes, Linux, Git, GitHub Actions](https://skillicons.dev/icons?i=python,ts,php,bash,flask,nodejs,bootstrap,mysql,docker,kubernetes,linux,git,githubactions)](https://skillicons.dev)
+
+Python · TypeScript · PHP · Bash · Flask · Node.js · Bootstrap · MySQL · Docker · Kubernetes ·
+Linux · Git · GitHub Actions · pytest · local LLMs (Ollama, llama.cpp, GGUF) · LLM APIs
+(OpenAI, Gemini) · REST API integrations · monitoring (Centreon)
 
 ## Contact
 
